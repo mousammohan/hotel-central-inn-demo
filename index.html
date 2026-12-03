@@ -294,6 +294,46 @@ body{font-family:'Montserrat',Arial,sans-serif!important}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}}
 
+
+/* ANDROID / NARROW MOBILE REFINEMENT — keep the desktop art direction */
+@media screen and (max-width:600px){
+ html,body{width:100%;overflow-x:clip}
+ .nav{top:12px!important}
+ .nav .wrap{width:calc(100% - 28px)!important}
+ .navin{min-height:68px!important;padding:11px 16px!important;gap:10px!important;border-radius:40px!important}
+ .nav .brand{gap:3px!important}
+ .nav .brand-name{font-size:23px!important;letter-spacing:-.075em!important}
+ .nav .brand small{font-size:7px!important;letter-spacing:.2em!important;margin-top:2px!important}
+ .nav .links .glass{padding:11px 13px!important;font-size:8px!important;letter-spacing:.08em!important}
+ .hero{min-height:auto!important;min-height:100svh!important;align-items:flex-start!important;background-position:57% center!important}
+ .heroContent{width:calc(100% - 38px)!important;padding:142px 0 30px!important}
+ .hero .eyebrow{font-size:8px!important;letter-spacing:.18em!important;line-height:1.6!important;margin-bottom:17px!important}
+ .hero h1{font-size:clamp(39px,10.5vw,58px)!important;line-height:.94!important;letter-spacing:-.075em!important;margin:0 0 21px!important;max-width:100%!important;overflow-wrap:normal!important}
+ .hero h1 span{font-size:.94em!important;-webkit-text-stroke:1.1px rgba(255,255,255,.9)!important;white-space:nowrap!important}
+ .hero p{font-size:clamp(14px,3.9vw,17px)!important;line-height:1.65!important;font-weight:600!important;max-width:100%!important;margin:0!important}
+ .heroActions{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:10px!important;margin-top:25px!important}
+ .heroActions a:first-child,.heroActions a:last-child{width:100%!important;min-height:54px!important;display:flex!important;align-items:center!important;justify-content:center!important;padding:15px 16px!important;font-size:9px!important;letter-spacing:.1em!important;text-align:center!important}
+ .hero .statrow{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important;margin-top:28px!important;padding-top:20px!important;border-top:1px solid rgba(255,255,255,.48)!important}
+ .hero .stat{min-height:82px!important;padding:14px 13px!important;border-radius:19px!important;gap:6px!important}
+ .hero .stat strong{font-size:30px!important;line-height:1!important}
+ .hero .stat span{font-size:8px!important;line-height:1.45!important;letter-spacing:.09em!important}
+ .hero .stat:last-child{grid-column:1/-1!important;min-height:70px!important}
+}
+@media screen and (max-width:380px){
+ .nav .wrap{width:calc(100% - 22px)!important}
+ .navin{padding:10px 13px!important}
+ .nav .brand-name{font-size:21px!important}
+ .nav .links .glass{font-size:7px!important;padding:10px 11px!important}
+ .heroContent{width:calc(100% - 32px)!important;padding-top:135px!important}
+ .hero h1{font-size:clamp(36px,10vw,43px)!important}
+ .hero h1 span{font-size:.9em!important}
+ .hero .stat strong{font-size:27px!important}
+}
+@media screen and (min-width:601px) and (max-width:760px){
+ .hero{align-items:center!important}
+ .heroContent{padding-top:155px!important}
+}
+
 </style></head><body>
 <header class="nav"><div class="wrap navin"><a class="brand" href="#home" aria-label="Central Inn, Dibrugarh"><span class="brand-name">central inn<span class="brand-dot">.</span></span><small>DIBRUGARH · ASSAM</small></a><nav class="links"><a href="#hotel">Hotel</a><a href="#rooms">Rooms</a><a href="#experience">Experience</a><a class="glass" href="#booking">Book a stay ↗</a></nav></div></header>
 <main id="home"><section class="hero"><div class="wrap heroContent"><div class="eyebrow">A thoughtful stay in Dibrugarh</div><h1>STAY WELL.<br><span>FEEL AT HOME.</span></h1><p>Discover a welcoming place to unwind, recharge and make the most of your time in Assam.</p><div class="heroActions"><a class="glass" href="#booking">Reserve your stay ↗</a><a class="glass" href="#hotel">Explore the hotel ↓</a></div><div class="statrow"><div class="stat"><strong>01</strong><span>Warm hospitality</span></div><div class="stat"><strong>02</strong><span>Comfort-led stays</span></div><div class="stat"><strong>03</strong><span>Easy booking</span></div></div></div></div></section>
