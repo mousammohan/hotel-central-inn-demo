@@ -90,6 +90,23 @@ body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-ser
 .roomGrid::-webkit-scrollbar-track{background:#eeeae1;border-radius:20px}
 .roomGrid::-webkit-scrollbar-thumb{background:#b8aa91;border-radius:20px}
 @media(max-width:700px){.roomGrid{gap:14px;margin-right:-2px;padding-bottom:16px}.roomGrid .room{flex:0 0 min(82vw,340px)}.roomPhoto{height:250px}.roomInfo{padding:18px 18px}}
+
+/* Final responsive polish */
+:root{color-scheme:light}
+html{scroll-padding-top:90px}
+::selection{background:#c9b48e;color:#172820}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #c9b48e;outline-offset:3px}
+.navin{box-shadow:0 14px 42px rgba(0,0,0,.14)}
+.sectionHead .kicker{margin-bottom:12px}
+.roomGrid .room{box-shadow:0 8px 28px rgba(29,43,35,.045)}
+.roomGrid .room:hover{box-shadow:0 22px 48px rgba(29,43,35,.12)}
+.roomEnquire{font-weight:600;letter-spacing:.015em}
+.booking .kicker{color:#d5bd93}
+.formNote{line-height:1.65}
+.footer a{transition:color .2s ease}
+.footer a:hover{color:#d8c6a4}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
 </style></head><body>
 <header class="nav"><div class="wrap navin"><a class="brand" href="#home">Hotel Central Inn<small>Dibrugarh · Assam</small></a><nav class="links"><a href="#hotel">Hotel</a><a href="#rooms">Rooms</a><a href="#experience">Experience</a><a class="glass" href="#booking">Book a stay ↗</a></nav></div></header>
 <main id="home"><section class="hero"><div class="wrap heroContent"><div class="eyebrow">A thoughtful stay in Dibrugarh</div><h1>Stay a little<br>closer to comfort.</h1><p>Discover a welcoming place to unwind, recharge and make the most of your time in Assam.</p><div class="heroActions"><a class="glass" href="#booking">Reserve your stay ↗</a><a class="glass" href="#hotel">Explore the hotel ↓</a></div></div></section>
