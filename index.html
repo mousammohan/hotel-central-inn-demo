@@ -419,6 +419,65 @@ body{font-family:'Montserrat',Arial,sans-serif!important}
  .heroActions a:first-child .cta-arrow{width:23px!important;height:23px!important}
 }
 
+
+/* SITE-WIDE PREMIUM CTA SYSTEM — solid champagne primary + frosted-glass secondary */
+:root{--cta-gold:#c5a059;--cta-gold-light:#d9bb7b;--cta-ink:#17130c}
+a,button{ -webkit-tap-highlight-color:transparent }
+.nav .links a.glass,
+.heroActions a:first-child,
+a.solid,
+button.submit,
+.experience a.glass{
+ display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:12px!important;
+ color:var(--cta-ink)!important;
+ background:linear-gradient(135deg,var(--cta-gold-light) 0%,var(--cta-gold) 58%,#b88d48 100%)!important;
+ border:1px solid rgba(255,238,198,.72)!important;
+ border-radius:999px!important;
+ box-shadow:0 9px 26px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.42)!important;
+ font-family:'Montserrat',Arial,sans-serif!important;font-weight:800!important;
+ letter-spacing:.11em!important;text-transform:uppercase!important;
+ text-decoration:none!important;
+ transition:transform .24s ease,box-shadow .24s ease,filter .24s ease!important;
+}
+.nav .links a.glass{padding:15px 24px!important;font-size:10px!important}
+.heroActions a:first-child{padding:18px 30px!important;min-height:62px!important;font-size:11px!important}
+a.solid{padding:18px 28px!important;font-size:11px!important}
+button.submit{width:100%!important;min-height:58px!important;padding:17px 26px!important;font-size:11px!important;cursor:pointer!important}
+.experience a.glass{padding:17px 27px!important;font-size:10px!important}
+.nav .links a.glass:hover,.heroActions a:first-child:hover,a.solid:hover,button.submit:hover,.experience a.glass:hover{
+ transform:translateY(-3px)!important;filter:brightness(1.06)!important;
+ box-shadow:0 15px 34px rgba(0,0,0,.27),inset 0 1px 0 rgba(255,255,255,.5)!important;
+}
+.heroActions a:last-child,
+.roomEnquire,
+a.glass:not(.nav .links a):not(.heroActions a:first-child):not(.experience a){
+ display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:11px!important;
+ color:#fff!important;background:rgba(14,20,23,.48)!important;
+ border:1px solid rgba(255,255,255,.24)!important;border-radius:999px!important;
+ backdrop-filter:blur(16px)!important;-webkit-backdrop-filter:blur(16px)!important;
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 8px 24px rgba(0,0,0,.12)!important;
+ font-family:'Montserrat',Arial,sans-serif!important;font-weight:700!important;
+ letter-spacing:.1em!important;text-transform:uppercase!important;text-decoration:none!important;
+ transition:transform .24s ease,border-color .24s ease,background .24s ease,box-shadow .24s ease!important;
+}
+.heroActions a:last-child{min-height:62px!important;padding:18px 30px!important;font-size:11px!important}
+.roomEnquire{padding:12px 19px!important;font-size:9px!important}
+a.glass:not(.nav .links a):not(.heroActions a:first-child):not(.heroActions a:last-child):not(.experience a):hover,
+.heroActions a:last-child:hover,.roomEnquire:hover{
+ transform:translateY(-2px)!important;background:rgba(255,255,255,.12)!important;
+ border-color:rgba(197,160,89,.72)!important;box-shadow:0 12px 28px rgba(0,0,0,.22)!important;
+}
+.heroActions .cta-arrow{display:inline-grid!important;place-items:center!important;width:23px!important;height:23px!important;border-radius:50%!important;font:600 16px/1 Arial,sans-serif!important;letter-spacing:0!important;background:rgba(23,19,12,.1)!important;color:inherit!important}
+.heroActions a:last-child .cta-arrow{background:rgba(255,255,255,.1)!important}
+@media(max-width:600px){
+ .nav .links a.glass{padding:11px 14px!important;font-size:8px!important}
+ .heroActions{align-items:stretch!important;gap:11px!important}
+ .heroActions a:first-child,.heroActions a:last-child{width:100%!important;min-height:56px!important;height:56px!important;padding:0 22px!important;font-size:9px!important}
+ button.submit{min-height:55px!important}
+ .roomEnquire{min-height:43px!important}
+}
+@media(prefers-reduced-motion:reduce){.nav .links a.glass,.heroActions a,a.solid,button.submit,.roomEnquire{transition:none!important}}
+
 </style></head><body>
 <header class="nav"><div class="wrap navin"><a class="brand" href="#home" aria-label="Central Inn, Dibrugarh"><span class="brand-name">central inn<span class="brand-dot">.</span></span><small>DIBRUGARH · ASSAM</small></a><nav class="links"><a href="#hotel">Hotel</a><a href="#rooms">Rooms</a><a href="#experience">Experience</a><a class="glass" href="#booking">Book a stay ↗</a></nav></div></header>
 <main id="home"><section class="hero"><div class="wrap heroContent"><div class="eyebrow">A thoughtful stay in Dibrugarh</div><h1>STAY WELL.<br><span>FEEL AT HOME.</span></h1><p>Discover a welcoming place to unwind, recharge and make the most of your time in Assam.</p><div class="heroActions"><a class="glass" href="#booking">Reserve your stay <span class="cta-arrow" aria-hidden="true">↗</span></a><a class="glass" href="#hotel">Explore the hotel <span class="cta-arrow" aria-hidden="true">↓</span></a></div><div class="statrow"><div class="stat"><strong>01</strong><span>Warm hospitality</span></div><div class="stat"><strong>02</strong><span>Comfort-led stays</span></div><div class="stat"><strong>03</strong><span>Easy booking</span></div></div></div></div></section>
