@@ -382,6 +382,43 @@ body{font-family:'Montserrat',Arial,sans-serif!important}
 }
 @media(prefers-reduced-motion:reduce){.heroActions a{transition:none!important}}
 
+
+/* SOLID ACCENT BUTTON SYSTEM — champagne gold, crisp and tactile */
+:root{--cta-gold:#d2ad68;--cta-gold-hover:#e0c184;--cta-ink:#17140f}
+.heroActions a:first-child,.submit,.solid{
+ background:#d2ad68!important;
+ background-color:#d2ad68!important;
+ background-image:none!important;
+ color:#17140f!important;
+ border:1px solid rgba(255,239,202,.78)!important;
+ border-radius:999px!important;
+ font-weight:800!important;
+ box-shadow:0 9px 24px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.38)!important;
+}
+.heroActions a:first-child:hover,.submit:hover,.solid:hover{
+ background:#e0c184!important;
+ background-color:#e0c184!important;
+ color:#14110b!important;
+ transform:translateY(-2px)!important;
+ box-shadow:0 14px 30px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.48)!important;
+}
+.heroActions a:first-child .cta-arrow{
+ width:27px!important;height:27px!important;
+ background:rgba(23,20,15,.12)!important;
+ border:1px solid rgba(23,20,15,.12)!important;
+ color:#17140f!important;
+ font-size:16px!important;
+}
+.heroActions a:last-child{
+ border-radius:999px!important;
+ background:rgba(13,19,22,.46)!important;
+ border:1px solid rgba(255,255,255,.25)!important;
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 8px 22px rgba(0,0,0,.16)!important;
+}
+@media(max-width:600px){
+ .heroActions a:first-child .cta-arrow{width:23px!important;height:23px!important}
+}
+
 </style></head><body>
 <header class="nav"><div class="wrap navin"><a class="brand" href="#home" aria-label="Central Inn, Dibrugarh"><span class="brand-name">central inn<span class="brand-dot">.</span></span><small>DIBRUGARH · ASSAM</small></a><nav class="links"><a href="#hotel">Hotel</a><a href="#rooms">Rooms</a><a href="#experience">Experience</a><a class="glass" href="#booking">Book a stay ↗</a></nav></div></header>
 <main id="home"><section class="hero"><div class="wrap heroContent"><div class="eyebrow">A thoughtful stay in Dibrugarh</div><h1>STAY WELL.<br><span>FEEL AT HOME.</span></h1><p>Discover a welcoming place to unwind, recharge and make the most of your time in Assam.</p><div class="heroActions"><a class="glass" href="#booking">Reserve your stay <span class="cta-arrow" aria-hidden="true">↗</span></a><a class="glass" href="#hotel">Explore the hotel <span class="cta-arrow" aria-hidden="true">↓</span></a></div><div class="statrow"><div class="stat"><strong>01</strong><span>Warm hospitality</span></div><div class="stat"><strong>02</strong><span>Comfort-led stays</span></div><div class="stat"><strong>03</strong><span>Easy booking</span></div></div></div></div></section>
